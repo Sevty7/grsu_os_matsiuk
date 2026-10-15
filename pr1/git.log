@@ -1,0 +1,24 @@
+commit 59da79ccf8785bbe240963f0b72397504e8e20cc
+Merge: 5f167a7 f458d21
+Author: Матюк Максим <maximmatuk22000077@gmail.com>
+Date:   Thu Oct 15 10:48:34 2026 +0300
+
+    Разрешен конфликт слияния
+
+commit 5f167a7378b9864fdeedae6d4ef6d2c79d2ac957
+Author: Матюк Максим <maximmatuk22000077@gmail.com>
+Date:   Thu Oct 15 10:44:25 2026 +0300
+
+    Добавлена основаная конфигурация
+
+commit f458d21d6439d7cad98ba9325f6dea8e07ed2ae9
+Author: Матюк Максим <maximmatuk22000077@gmail.com>
+Date:   Thu Oct 15 10:43:26 2026 +0300
+
+    Добавлено изменение в pr1
+
+commit c2d3670c927ee8a385954a459357e43db154857f
+Author: Матюк Максим <maximmatuk22000077@gmail.com>
+Date:   Thu Oct 15 10:42:00 2026 +0300
+
+    Первый коммит
