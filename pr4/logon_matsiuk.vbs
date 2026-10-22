@@ -1,0 +1,1 @@
+msgbox "Welcome, Matsiuk! Вариант 20"
