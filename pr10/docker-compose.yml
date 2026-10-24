@@ -1,0 +1,28 @@
+version: '3.3'
+services:
+  joomla:
+    image: joomla
+    restart: always
+    links:
+      - wordpressdb-matsiuk:mysql
+    ports:
+      - "8080:80"
+    working_dir: /var/www/html
+    volumes:
+      - "/opt/wp-content_20:/var/www/html"
+    environment:
+      JOOMLA_DB_HOST: wordpressdb-matsiuk:3306
+      JOOMLA_DB_USER: wordpress
+      JOOMLA_DB_PASSWORD: secret_20
+      JOOMLA_DB_NAME: wordpress
+
+  wordpressdb-matsiuk:
+    image: mariadb:latest
+    restart: always
+    volumes:
+      - "/opt/mysql_20:/var/lib/mysql"
+    environment:
+      MYSQL_ROOT_PASSWORD: secret_20
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: secret_20
